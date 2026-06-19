@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Contigo — Chat Vera</title>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- BOTÓN FLOTANTE -->
+  <button id="chat-trigger" aria-label="Abrir chat con Vera">
+
+    <span class="trigger-icon">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+        <path
+          d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+          stroke="white"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+    </span>
+
+    <span class="trigger-close">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <line
+          x1="18"
+          y1="6"
+          x2="6"
+          y2="18"
+          stroke="white"
+          stroke-width="2.5"
+          stroke-linecap="round"
+        />
+        <line
+          x1="6"
+          y1="6"
+          x2="18"
+          y2="18"
+          stroke="white"
+          stroke-width="2.5"
+          stroke-linecap="round"
+        />
+      </svg>
+    </span>
+
+    <span class="notif-dot"></span>
+  </button>
+
+  <!-- CHAT -->
+  <div id="chat-window">
+
+    <!-- HEADER -->
+    <div class="chat-header">
+
+      <div class="chat-avatar">V</div>
+
+      <div class="chat-header-info">
+        <h2>Vera</h2>
+        <p>
+          <span class="online-dot"></span>
+          Aquí contigo
+        </p>
+      </div>
+
+    </div>
+
+    <!-- MENSAJES -->
+    <div class="chat-messages" id="chat-msgs">
+
+      <div class="msg vera">
+
+        <div class="msg-av vera-av">V</div>
+
+        <div>
+
+          <div class="bubble">
+            Hola, soy <strong>Vera</strong>.
+            Estoy aquí para escucharte 💙
+          </div>
+
+          <div class="msg-time">Ahora</div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- INPUT -->
+    <div class="chat-input-area">
+
+      <div class="input-row">
+
+        <textarea
+          id="vera-input"
+          rows="1"
+          placeholder="Escríbeme..."
+        ></textarea>
+
+        <button id="vera-send">
+
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"
+            />
+          </svg>
+
+        </button>
+
+      </div>
+
+      <p class="chat-hint">
+        Tu espacio seguro 💙
+      </p>
+
+    </div>
+
+  </div>
+
+  <script src="vera.js"></script>
+
+</body>
+</html>

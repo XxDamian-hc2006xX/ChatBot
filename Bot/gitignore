@@ -1,0 +1,11 @@
+# Secretos — NUNCA subir esto a Git
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Sistema
+.DS_Store
